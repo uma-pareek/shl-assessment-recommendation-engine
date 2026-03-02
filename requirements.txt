@@ -1,0 +1,16 @@
+# Data Handling
+pandas
+openpyxl
+
+# AI and Machine Learning
+sentence-transformers
+torch
+
+# API Framework
+fastapi
+uvicorn
+pydantic
+
+# Web Scraping
+selenium
+webdriver-manager
